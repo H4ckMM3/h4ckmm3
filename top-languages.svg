@@ -32,42 +32,42 @@
   <text x="352" y="78" font-size="14" fill="#79344f">По объёму кода · без TeX</text>
   <g transform="translate(352 117)">
   <text x="0" y="0" fill="#79344f" font-size="16" font-weight="640">Python</text>
-  <text x="239" y="0" fill="#a51f61" font-size="16" text-anchor="end">51,7%</text>
+  <text x="239" y="0" fill="#a51f61" font-size="16" text-anchor="end">50,7%</text>
   <rect x="0" y="11" width="239" height="9" rx="4.5" fill="#f4d6e6"/>
-  <rect class="bar" style="--delay:0ms" x="0" y="11" width="123.65" height="9" rx="4.5" fill="url(#ink)"/>
-  <clipPath id="fill-0"><rect x="0" y="11" width="123.65" height="9" rx="4.5"/></clipPath>
+  <rect class="bar" style="--delay:0ms" x="0" y="11" width="121.11" height="9" rx="4.5" fill="url(#ink)"/>
+  <clipPath id="fill-0"><rect x="0" y="11" width="121.11" height="9" rx="4.5"/></clipPath>
   <g clip-path="url(#fill-0)"><rect class="shine" style="--delay:0ms" x="-60" y="11" width="60" height="9" fill="url(#highlight)"/></g>
 </g><g transform="translate(352 173)">
   <text x="0" y="0" fill="#79344f" font-size="16" font-weight="640">HTML</text>
-  <text x="239" y="0" fill="#a51f61" font-size="16" text-anchor="end">42,4%</text>
+  <text x="239" y="0" fill="#a51f61" font-size="16" text-anchor="end">41,6%</text>
   <rect x="0" y="11" width="239" height="9" rx="4.5" fill="#f4d6e6"/>
-  <rect class="bar" style="--delay:160ms" x="0" y="11" width="101.39" height="9" rx="4.5" fill="url(#ink)"/>
-  <clipPath id="fill-1"><rect x="0" y="11" width="101.39" height="9" rx="4.5"/></clipPath>
+  <rect class="bar" style="--delay:160ms" x="0" y="11" width="99.31" height="9" rx="4.5" fill="url(#ink)"/>
+  <clipPath id="fill-1"><rect x="0" y="11" width="99.31" height="9" rx="4.5"/></clipPath>
   <g clip-path="url(#fill-1)"><rect class="shine" style="--delay:380ms" x="-60" y="11" width="60" height="9" fill="url(#highlight)"/></g>
 </g><g transform="translate(352 229)">
   <text x="0" y="0" fill="#79344f" font-size="16" font-weight="640">CSS</text>
   <text x="239" y="0" fill="#a51f61" font-size="16" text-anchor="end">3,7%</text>
   <rect x="0" y="11" width="239" height="9" rx="4.5" fill="#f4d6e6"/>
-  <rect class="bar" style="--delay:320ms" x="0" y="11" width="8.92" height="9" rx="4.5" fill="url(#ink)"/>
-  <clipPath id="fill-2"><rect x="0" y="11" width="8.92" height="9" rx="4.5"/></clipPath>
+  <rect class="bar" style="--delay:320ms" x="0" y="11" width="8.73" height="9" rx="4.5" fill="url(#ink)"/>
+  <clipPath id="fill-2"><rect x="0" y="11" width="8.73" height="9" rx="4.5"/></clipPath>
   <g clip-path="url(#fill-2)"><rect class="shine" style="--delay:760ms" x="-60" y="11" width="60" height="9" fill="url(#highlight)"/></g>
 </g><g transform="translate(623 117)">
+  <text x="0" y="0" fill="#79344f" font-size="16" font-weight="640">TypeScript</text>
+  <text x="239" y="0" fill="#a51f61" font-size="16" text-anchor="end">2,0%</text>
+  <rect x="0" y="11" width="239" height="9" rx="4.5" fill="#f4d6e6"/>
+  <rect class="bar" style="--delay:480ms" x="0" y="11" width="4.83" height="9" rx="4.5" fill="url(#ink)"/>
+  <clipPath id="fill-3"><rect x="0" y="11" width="4.83" height="9" rx="4.5"/></clipPath>
+  <g clip-path="url(#fill-3)"><rect class="shine" style="--delay:1140ms" x="-60" y="11" width="60" height="9" fill="url(#highlight)"/></g>
+</g><g transform="translate(623 173)">
   <text x="0" y="0" fill="#79344f" font-size="16" font-weight="640">JavaScript</text>
   <text x="239" y="0" fill="#a51f61" font-size="16" text-anchor="end">1,2%</text>
   <rect x="0" y="11" width="239" height="9" rx="4.5" fill="#f4d6e6"/>
-  <rect class="bar" style="--delay:480ms" x="0" y="11" width="2.76" height="9" rx="4.5" fill="url(#ink)"/>
-  <clipPath id="fill-3"><rect x="0" y="11" width="2.76" height="9" rx="4.5"/></clipPath>
-  <g clip-path="url(#fill-3)"><rect class="shine" style="--delay:1140ms" x="-60" y="11" width="60" height="9" fill="url(#highlight)"/></g>
-</g><g transform="translate(623 173)">
-  <text x="0" y="0" fill="#79344f" font-size="16" font-weight="640">PHP</text>
-  <text x="239" y="0" fill="#a51f61" font-size="16" text-anchor="end">0,8%</text>
-  <rect x="0" y="11" width="239" height="9" rx="4.5" fill="#f4d6e6"/>
-  <rect class="bar" style="--delay:640ms" x="0" y="11" width="2.00" height="9" rx="4.5" fill="url(#ink)"/>
-  <clipPath id="fill-4"><rect x="0" y="11" width="2.00" height="9" rx="4.5"/></clipPath>
+  <rect class="bar" style="--delay:640ms" x="0" y="11" width="2.78" height="9" rx="4.5" fill="url(#ink)"/>
+  <clipPath id="fill-4"><rect x="0" y="11" width="2.78" height="9" rx="4.5"/></clipPath>
   <g clip-path="url(#fill-4)"><rect class="shine" style="--delay:1520ms" x="-60" y="11" width="60" height="9" fill="url(#highlight)"/></g>
 </g><g transform="translate(623 229)">
-  <text x="0" y="0" fill="#79344f" font-size="16" font-weight="640">SCSS</text>
-  <text x="239" y="0" fill="#a51f61" font-size="16" text-anchor="end">0,1%</text>
+  <text x="0" y="0" fill="#79344f" font-size="16" font-weight="640">PHP</text>
+  <text x="239" y="0" fill="#a51f61" font-size="16" text-anchor="end">0,8%</text>
   <rect x="0" y="11" width="239" height="9" rx="4.5" fill="#f4d6e6"/>
   <rect class="bar" style="--delay:800ms" x="0" y="11" width="2.00" height="9" rx="4.5" fill="url(#ink)"/>
   <clipPath id="fill-5"><rect x="0" y="11" width="2.00" height="9" rx="4.5"/></clipPath>
